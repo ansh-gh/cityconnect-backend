@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime Data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+
+# Build Files
+dist/
+build/
+
+# Temporary Files
+tmp/
+temp/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# JetBrains
+*.iml
+
+# Expo / React Native (if frontend is in same repo)
+.expo/
+.expo-shared/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Environment Files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database Dumps
+*.sql.gz
+*.dump
+
+# Uploads (if storing user uploads locally)
+uploads/
+
+# SSL Certificates
+*.pem
+*.key
+*.crt
+
+# Misc
+*.tgz
+*.bak
